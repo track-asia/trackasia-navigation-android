@@ -1,13 +1,8 @@
-<p align="center">
-  <a href="https://jitpack.io/#trackasia/trackasia-navigation-android">
-    <img src="https://jitpack.io/v/track-asia/trackasia-navigation-android.svg"
-         alt="Jitpack">
-  </a>
-</p>
+# TrackAsia Navigation SDK for Android
 
-# Maplibre Navigation SDK for Android
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.track-asia/navigation-core?label=navigation-core)](https://central.sonatype.com/artifact/io.github.track-asia/navigation-core)
 
-The Maplibre Navigation SDK for Android is built on a fork of the [Mapbox Navigation SDK v0.19](https://github.com/flitsmeister/flitsmeister-navigation-android/tree/v0.19.0) which is built on top of the [Mapbox Directions API](https://www.mapbox.com/directions) and contains the logic needed to get timed navigation instructions.
+The TrackAsia Navigation SDK for Android is built on a fork of the [Mapbox Navigation SDK v0.19](https://github.com/flitsmeister/flitsmeister-navigation-android/tree/v0.19.0) which is built on top of the [Mapbox Directions API](https://www.mapbox.com/directions) and contains the logic needed to get timed navigation instructions.
 
 With this SDK you can implement turn-by-turn navigation in your own Android app while hosting your Map tiles and Directions API.
 
@@ -34,8 +29,8 @@ All issues are covered with this SDK.
 ## What have we changed
 
 - We completely removed the UI part from the SDK so it will only contain the logic for navigation and not the visuals.
-- We upgraded the [Mapbox Maps SDK for Android](https://github.com/mapbox/mapbox-gl-native/tree/master/platform/android) to [TrackAsia Native for Android](https://github.com/track-asia/trackasia-gl-native/tree/master/platform/android) version 9.4.0.
-- We upgraded the [NavigationRoute](https://github.com/flitsmeister/flitsmeister-navigation-android/blob/master/libandroid-navigation/src/main/java/com/mapbox/services/android/navigation/v5/navigation/NavigationRoute.java#L425) 
+- We upgraded the [Mapbox Maps SDK for Android](https://github.com/mapbox/mapbox-gl-native/tree/master/platform/android) to [TrackAsia Native for Android](https://github.com/track-asia/trackasia-native) version 9.4.0.
+- We upgraded the [NavigationRoute](https://github.com/flitsmeister/flitsmeister-navigation-android) 
  with the possibility to add an interceptor to the request.
 - We changed the [locationLayerPlugin](https://github.com/mapbox/mapbox-plugins-android) to the [location component](https://docs.mapbox.com/android/api/map-sdk/8.5.0/com/mapbox/mapboxsdk/location/LocationComponent.html)
 - We updated the logic around the implementation of the locationEngine so it can be used with the new locationEngine from the [Mapbox SDK](https://github.com/mapbox/mapbox-gl-native/tree/master/platform/android).
